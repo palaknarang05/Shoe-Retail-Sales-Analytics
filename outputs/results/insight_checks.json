@@ -1,0 +1,147 @@
+{
+  "A_individual_vs_retailer_list_price": {
+    "products_compared": 55,
+    "avg_ratio_individual_to_retailer": 1.594,
+    "products_where_individual_price_higher": 55
+  },
+  "B_discount_qty_threshold": {
+    "min_units_discounted_line": 101,
+    "retailer_lines_with_units_ge_min": 612,
+    "of_those_discounted": 360,
+    "pct_discounted_when_units_ge_50": 37.6,
+    "pct_discounted_when_units_lt_50": 0.0
+  },
+  "C_units_per_sku_by_size": {
+    "6": {
+      "units": 25503,
+      "skus": 11,
+      "units_per_sku": 2318.0
+    },
+    "7": {
+      "units": 26704,
+      "skus": 11,
+      "units_per_sku": 2428.0
+    },
+    "8": {
+      "units": 19320,
+      "skus": 8,
+      "units_per_sku": 2415.0
+    },
+    "9": {
+      "units": 23542,
+      "skus": 10,
+      "units_per_sku": 2354.0
+    },
+    "10": {
+      "units": 17864,
+      "skus": 7,
+      "units_per_sku": 2552.0
+    },
+    "11": {
+      "units": 17763,
+      "skus": 8,
+      "units_per_sku": 2220.0
+    }
+  },
+  "C_units_per_sku_by_color": {
+    "Black": {
+      "units": 28715,
+      "skus": 13,
+      "units_per_sku": 2209.0
+    },
+    "Brown": {
+      "units": 15446,
+      "skus": 6,
+      "units_per_sku": 2574.0
+    },
+    "Navy": {
+      "units": 37019,
+      "skus": 15,
+      "units_per_sku": 2468.0
+    },
+    "Tan": {
+      "units": 29815,
+      "skus": 13,
+      "units_per_sku": 2293.0
+    },
+    "White": {
+      "units": 19701,
+      "skus": 8,
+      "units_per_sku": 2463.0
+    }
+  },
+  "D_supplier_price_vs_product_avg_pct": {
+    "Agra Soles & Co.": -0.41,
+    "Taj Footwear Components": -0.4,
+    "Kanpur Polymers": 0.82,
+    "Delhi TPR Works": -0.59,
+    "Chennai EVA Hub": -0.4,
+    "Ludhiana PU Mfg": 0.97
+  },
+  "D_avg_spread_max_vs_min_supplier_pct": 7.0,
+  "D_supplier_sole_mix_pct": {
+    "Agra Soles & Co.": {
+      "EVA": 16.8,
+      "PU": 29.2,
+      "PVC": 24.7,
+      "Rubber": 20.2,
+      "TPR": 9.1
+    },
+    "Chennai EVA Hub": {
+      "EVA": 21.8,
+      "PU": 22.3,
+      "PVC": 19.1,
+      "Rubber": 23.2,
+      "TPR": 13.6
+    },
+    "Delhi TPR Works": {
+      "EVA": 26.8,
+      "PU": 24.4,
+      "PVC": 16.2,
+      "Rubber": 19.5,
+      "TPR": 13.0
+    },
+    "Kanpur Polymers": {
+      "EVA": 20.2,
+      "PU": 28.8,
+      "PVC": 20.7,
+      "Rubber": 21.8,
+      "TPR": 8.5
+    },
+    "Ludhiana PU Mfg": {
+      "EVA": 16.0,
+      "PU": 22.7,
+      "PVC": 21.2,
+      "Rubber": 30.5,
+      "TPR": 9.7
+    },
+    "Taj Footwear Components": {
+      "EVA": 23.8,
+      "PU": 27.3,
+      "PVC": 14.6,
+      "Rubber": 24.4,
+      "TPR": 9.9
+    }
+  },
+  "E_below_cost_lines": {
+    "lines": 50,
+    "pct_of_lines": 2.31,
+    "units": 3688,
+    "est_loss": 8416.88,
+    "customer_types": {
+      "Retailer": 28,
+      "Individual": 22
+    },
+    "est_overall_gross_margin_pct": 21.0
+  },
+  "F_half_year": {
+    "H1": 4271710.82,
+    "H2": 5289435.09,
+    "H2_vs_H1_pct": 23.8,
+    "H2_share_pct": 55.3
+  },
+  "G_weekend_share_of_revenue_pct": 6.1,
+  "G_weekend_sale_lines": 623,
+  "H_purchase_spend_minus_net_revenue": 5242431.4,
+  "H_jan_purchase_share_of_year_pct": 19.1
+}

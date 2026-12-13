@@ -1,0 +1,34 @@
+{
+  "top10_products_share_pct": 30.3,
+  "top_product": [
+    "P051",
+    390429.78
+  ],
+  "median_units_per_line": 30.0,
+  "mean_units_per_line": 60.5,
+  "retailer_median_units": 109.0,
+  "individual_median_units": 8.0,
+  "corr_qty_vs_price": -0.398,
+  "discounted_line_discount_pct_range": [
+    5.01,
+    11.99
+  ],
+  "revenue_by_weekday": {
+    "Friday": 1948459.0,
+    "Monday": 1740118.0,
+    "Saturday": 283008.0,
+    "Sunday": 299038.0,
+    "Thursday": 1687133.0,
+    "Tuesday": 1761044.0,
+    "Wednesday": 1842346.0
+  },
+  "revenue_by_quarter": {
+    "Q1": 2095742.92,
+    "Q2": 2175967.9,
+    "Q3": 2644033.79,
+    "Q4": 2645401.3
+  },
+  "units_purchased_to_sold_ratio": 1.97,
+  "january_purchase_units": 49414,
+  "share_of_units_sold_to_retailers_pct": 93.3
+}

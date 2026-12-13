@@ -1,0 +1,29 @@
+check,sql,pandas,match
+total units sold,130696.0,130696.0,True
+gross sales,9901667.33,9901667.33,True
+total discounts,340521.42,340521.42,True
+net revenue,9561145.91,9561145.91,True
+best month revenue (Aug),1052278.0,1052278.0,True
+worst month revenue (Feb),576442.01,576442.01,True
+best month == Aug (1/0),1.0,1.0,True
+net revenue by brand: Relaxo,3411156.39,3411156.39,True
+net revenue by brand: Action,2699433.58,2699433.58,True
+net revenue by brand: Unbranded,1198635.97,1198635.97,True
+net revenue by brand: Liberty,1054718.73,1054718.73,True
+net revenue by brand: Lancer,626721.58,626721.58,True
+net revenue by brand: Bata,570479.66,570479.66,True
+net revenue by sole_type: PU,2681627.72,2681627.72,True
+net revenue by sole_type: Rubber,2406366.69,2406366.69,True
+net revenue by sole_type: PVC,1849624.64,1849624.64,True
+net revenue by sole_type: EVA,1655977.73,1655977.73,True
+net revenue by sole_type: TPR,967549.13,967549.13,True
+net revenue customer: Retailer,8556491.51,8556491.51,True
+net revenue customer: Individual,1004654.4,1004654.4,True
+units purchased,258101.0,258101.0,True
+purchase spend,14803577.31,14803577.31,True
+spend supplier: Taj Footwear Components,3150837.54,3150837.54,True
+spend supplier: Kanpur Polymers,2578036.74,2578036.74,True
+spend supplier: Chennai EVA Hub,2565381.33,2565381.33,True
+spend supplier: Agra Soles & Co.,2396828.23,2396828.23,True
+spend supplier: Ludhiana PU Mfg,2372565.07,2372565.07,True
+spend supplier: Delhi TPR Works,1739928.4,1739928.4,True

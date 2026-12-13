@@ -1,0 +1,5 @@
+table,rows,columns,blank_cells,exact_duplicate_rows,duplicate_primary_keys,rejected,clean_rows
+products,55,6,0,0,0,0,55
+suppliers,6,3,0,0,0,0,6
+purchases,618,7,0,0,0,0,618
+sales,2161,7,0,0,0,0,2161

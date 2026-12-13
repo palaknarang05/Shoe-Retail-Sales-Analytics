@@ -1,0 +1,7 @@
+supplier_name,supplier_city,purchase_orders,units_purchased,total_spend,weighted_avg_cost_per_unit,spend_share_pct,spend_rank
+Taj Footwear Components,Agra,118,52705.0,3150837.54,59.78,21.3,1
+Kanpur Polymers,Kanpur,103,43966.0,2578036.74,58.64,17.4,2
+Chennai EVA Hub,Chennai,111,44266.0,2565381.33,57.95,17.3,3
+Agra Soles & Co.,Agra,99,41245.0,2396828.23,58.11,16.2,4
+Ludhiana PU Mfg,Ludhiana,105,41985.0,2372565.07,56.51,16.0,5
+Delhi TPR Works,New Delhi,82,33934.0,1739928.4,51.27,11.8,6

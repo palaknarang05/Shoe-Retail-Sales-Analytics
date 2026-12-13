@@ -1,0 +1,11 @@
+rnk,product_id,brand,sole_type,size,color,units_sold,net_revenue
+1,P051,Relaxo,PU,7,Navy,3825.0,390429.78
+2,P042,Action,PVC,10,Brown,2980.0,326509.94
+3,P039,Unbranded,PU,11,Tan,2913.0,322130.07
+4,P007,Relaxo,Rubber,8,Tan,2866.0,321588.74
+5,P054,Action,PVC,6,Black,2608.0,279746.74
+6,P037,Relaxo,Rubber,10,Brown,3060.0,270533.7
+7,P028,Liberty,EVA,11,Black,2274.0,257130.63
+8,P003,Action,PVC,9,Black,2556.0,246845.05
+9,P012,Liberty,PU,11,Black,2237.0,245174.37
+10,P032,Liberty,PU,7,Tan,2255.0,238819.21

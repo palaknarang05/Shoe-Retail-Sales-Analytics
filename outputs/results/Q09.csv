@@ -1,0 +1,5 @@
+discount_band,sale_lines,units_sold,avg_units_per_line,total_discounts
+0 No discount,1801,76244.0,42.3,0.0
+1 Under 7%,102,14973.0,146.8,67008.54
+2 7% to <10%,160,24574.0,153.6,153274.58
+3 10% and above,98,14905.0,152.1,120238.3

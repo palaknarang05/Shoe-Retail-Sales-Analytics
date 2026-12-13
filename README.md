@@ -80,8 +80,7 @@ Descriptive statistics, 8 figures in `outputs/figures/`, and **28 cross-checks p
 
 ## 8. Tableau dashboards (`tableau/`)
 Three dashboards: **Sales Overview**, **Product Performance**, **Inventory & Procurement** (screenshots in `images/`).
-- ⚠️ **I could not edit the `.twb` workbook** (no Tableau available). It is unchanged. `tableau/TABLEAU_GUIDE.md` lists the exact data connections, calculated fields, KPIs, charts and filters to apply, including a fix for the misleading existing `Reorder Status` field.
-- `tableau/data/*.csv` are verified exports from MySQL (totals checked against the cleaned data).
+.
 
 ![Sales Overview](images/sales-overview.png)
 ![Product Performance](images/product-performance.png)
